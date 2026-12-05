@@ -1,2 +1,2 @@
-point,file,start_time,ref_start_c,end_time,ref_end_c,notes
+1,point1_icebath.csv,19:28:25,1.5,19:30:25,1.4,ice-water bath; reference probe in water outside bag; sensors in air inside bag1,point1_icebath.csv,19:28:25,1.5,19:30:25,1.4,ice-water bath; reference probe in water outside bag; sensors in air inside bagpoint,file,start_time,ref_start_c,end_time,ref_end_c,notes
 3,point3_room.csv,22:02:20,26.3,22:04:20,26.2,room air
