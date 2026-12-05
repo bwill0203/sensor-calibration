@@ -1,2 +1,4 @@
-1,point1_icebath.csv,19:28:25,1.5,19:30:25,1.4,ice-water bath; reference probe in water outside bag; sensors in air inside bag1,point1_icebath.csv,19:28:25,1.5,19:30:25,1.4,ice-water bath; reference probe in water outside bag; sensors in air inside bagpoint,file,start_time,ref_start_c,end_time,ref_end_c,notes
-3,point3_room.csv,22:02:20,26.3,22:04:20,26.2,room air
+point,file,start_time,ref_start_c,end_time,ref_end_c,notes
+3,point3_room.csv,2026-12-03 22:02:20,26.3,2026-12-03 22:04:20,26.2,room air
+1,point1_icebath.csv,2026-12-04 19:28:25,1.5,2026-12-04 19:30:25,1.4,ice-water bath; probe in water outside bag; sensors in air inside bag
+2,point2_coldtap.csv,2026-12-04 19:52:17,20.8,2026-12-04 19:54:17,20.8,cold tap water bath; probe outside bag; thermistor read low at 19:49 during re-seating - excluded (outside window)
