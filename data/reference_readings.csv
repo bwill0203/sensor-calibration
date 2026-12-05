@@ -2,3 +2,4 @@ point,file,start_time,ref_start_c,end_time,ref_end_c,notes
 3,point3_room.csv,2026-12-03 22:02:20,26.3,2026-12-03 22:04:20,26.2,room air
 1,point1_icebath.csv,2026-12-04 19:28:25,1.5,2026-12-04 19:30:25,1.4,ice-water bath; probe in water outside bag; sensors in air inside bag
 2,point2_coldtap.csv,2026-12-04 19:52:17,20.8,2026-12-04 19:54:17,20.8,cold tap water bath; probe outside bag; thermistor read low at 19:49 during re-seating - excluded (outside window)
+4,point4_warm.csv,2026-12-04 20:20:25,34.8,2026-12-04 20:22:25,34.3,warm tap water bath; probe outside bag; reference fell 0.5 C during window (bath cooling)
